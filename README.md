@@ -137,3 +137,10 @@ You can use Jinja2 templates directly in any text field within C.A.F.E. For more
 ## ⚖️ License
 
 MIT License. Created by [Federico Zivolo](https://github.com/FezVrasta).
+
+
+## 💬 Where to talk
+- Bug → Issues
+- Feature request / idea → Discussions
+## 📄 License
+MIT
